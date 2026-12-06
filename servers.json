@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Belgorod",
+    "dopname": "(RP)",
+    "ip": "5.182.4.101",
+    "port": 8097,
+    "online": 999,
+    "maxonline": 1000
+  }
+]
